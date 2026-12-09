@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ลิงก์รวมสินค้า</title>
+<meta name="robots" content="noindex"><meta name="x" content="หน้าลิงก์รวมสินค้าสำหรับใส่ในไบโอ Instagram ของเพจรีวิวของคุ้ม แยกตามเพจ ทั้งของใช้ในบ้าน ความงาม แม่และเด็ก แกดเจ็ต และของกิน ผู้ชมค้นหาสินค้าแล้วแตะเพื่อไปซื้อที่ Shopee หน้าตาเป็นการ์ดสินค้าสองคอลัมน์บนพื้นสีประจำเพจ คล้าย Linktree">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: เพื่อนสนิทที่ชอบป้ายยา สดใส เป็นกันเอง
+   IDEA: ชั้นวางของหน้าร้าน แต่ละเพจคือร้านสีของตัวเอง
+   PICTURE: การ์ดสินค้ารูปใหญ่สองคอลัมน์ เต็มจอตั้งแต่หน้าแรก
+   COLOUR and TYPE: สีประจำเพจเต็มพื้นหัว, การ์ดขาว, Kanit หัวข้อ + Sarabun เนื้อความ
+   LAYOUT: หัวร้าน > ค้นหา > ชั้นสินค้า > ข้อความแจ้งลิงก์แอฟฟิลิเอต */
+:root{color-scheme:light dark;--bg:light-dark(#fff8f1,#17120f);--card:light-dark(#fff,#241d18);--ink:light-dark(#1d1712,#f6eee6);--mute:light-dark(#6d6158,#b9aca1);--line:light-dark(#eadfd4,#3a302a);--c:#ee4d2d;--c2:#ffe3d6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Sarabun,"Noto Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.k{font-family:Kanit,Sarabun,sans-serif;font-weight:700;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--c);color:#fff;padding:28px max(5vw,16px) 64px;position:relative;overflow:hidden}
+.top::after{content:"";position:absolute;inset:auto -10% -1px;height:34px;background:var(--bg);border-radius:50% 50% 0 0/100% 100% 0 0}
+.wrap{max-width:720px;margin:0 auto;position:relative}
+.logo{width:64px;height:64px;border-radius:50%;background:#fff;color:var(--c);display:grid;place-items:center;font:700 28px Kanit,sans-serif;box-shadow:0 6px 18px rgb(0 0 0/.18);margin-bottom:14px}
+.top h1{font-size:clamp(30px,8vw,44px);text-wrap:balance}
+.top p{margin:8px 0 0;font-size:16px;opacity:.95}
+.handle{font-weight:600}
+.back{display:inline-flex;align-items:center;gap:6px;color:#fff;text-decoration:none;font-size:14px;opacity:.9;margin-bottom:14px;min-height:32px}
+</style>
+<header class="top"><div class="wrap" id="head"><div class="logo">🛒</div><h1>ลิงก์รวมสินค้า</h1><p>กำลังโหลด…</p></div></header>
+
+<style>
+main{padding:0 max(5vw,16px) 40px}
+.bar{max-width:720px;margin:-30px auto 18px;position:relative}
+.bar input{width:100%;height:52px;border-radius:26px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px Sarabun,sans-serif;padding:0 20px 0 48px;box-shadow:0 8px 24px rgb(0 0 0/.08)}
+.bar svg{position:absolute;left:18px;top:16px;width:20px;height:20px;stroke:var(--mute)}
+.grid{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .15s}
+.p:hover{transform:translateY(-2px)}
+.p img{width:100%;aspect-ratio:1;object-fit:cover;background:#fff;display:block}
+.p .t{padding:10px 12px 0;font-size:14px;line-height:1.35;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.p .b{margin:10px 12px 12px;min-height:40px;border-radius:12px;background:var(--c);color:#fff;font:600 14px Kanit,sans-serif;display:grid;place-items:center}
+.empty{max-width:720px;margin:24px auto;text-align:center;color:var(--mute)}
+.pages{max-width:720px;margin:0 auto;display:grid;gap:12px}
+.pg{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;min-height:72px}
+.pg i{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font-style:normal;font-size:22px}
+.pg b{font:700 18px Kanit,sans-serif;display:block}
+.pg span{color:var(--mute);font-size:14px}
+.note{max-width:720px;margin:28px auto 0;color:var(--mute);font-size:13px;line-height:1.6;text-align:center}
+</style>
+<main>
+<div class="bar" id="bar" hidden><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="ค้นหาสินค้าที่เห็นในโพสต์" aria-label="ค้นหาสินค้า"></div>
+<div id="list"></div>
+<p class="note">ลิงก์ในหน้านี้เป็นลิงก์แอฟฟิลิเอต ถ้าซื้อผ่านลิงก์ เพจจะได้ค่าคอมมิชชันเล็กน้อย โดยคุณจ่ายราคาเท่าเดิม<br>ราคาและโปรโมชันล่าสุดดูได้ในแอป Shopee</p>
+</main>
+
+<script>
+{
+const PAGES=[{"key": "home", "name": "ของต้องใช้", "ig": "@homemusthave.t", "tag": "ของใช้ในบ้าน ครัว จัดบ้าน", "c": "#2f7d5b", "e": "🏠"}, {"key": "beauty", "name": "สวยคุ้มบอกต่อ", "ig": "@beautykhum.t", "tag": "สกินแคร์ เมคอัพ ของสวยราคาคุ้ม", "c": "#d6336c", "e": "💄"}, {"key": "mom", "name": "แม่ช้อปลูกใช้", "ig": "@momshop.kids.t", "tag": "ของใช้แม่และเด็ก ของเล่น", "c": "#e8862a", "e": "🍼"}, {"key": "gadget", "name": "แกดเจ็ตคุ้มบอกต่อ", "ig": "@gadgetkhum.t", "tag": "แกดเจ็ต ไอที เครื่องใช้ไฟฟ้า", "c": "#2457c5", "e": "🔌"}, {"key": "food", "name": "หิวเมื่อไหร่ก็ดีลเลย", "ig": "@hungrydeal.t", "tag": "ขนม ของกิน ดีลอร่อย", "c": "#c2410c", "e": "🍜"}];
+const P=[["home", "ชุดผ้าปูเส้นใยไผ่ ErgoLab เย็นสบาย", "7AfKShaaKG", "https://down-tx-th.img.susercontent.com/th-11134207-81ztj-mux5x0ip258jdd.webp"], ["home", "ชุดผ้านวมคอตตอน QUILT&CO สีทูโทน", "4fxzU73Q5C", "https://down-tx-th.img.susercontent.com/th-11134207-7rasj-m32fiw60vvtu96.webp"], ["home", "ที่นอนพ็อกเก็ตสปริง Novilla หนา 10 นิ้ว", "8pnYRlz6hC", "https://down-tx-th.img.susercontent.com/th-11134207-81zto-mvne0c24kavbc0.webp"], ["home", "หมอนรองคอ Mr.Big Travel Pillow", "7AfKSiJXp2", "https://down-tx-th.img.susercontent.com/th-11134207-7qul1-lfhpgsfcbe0ea0.webp"], ["home", "ไฟระย้าโซลาร์เซลล์ MODI แสงเหลือง", "AKcMEYGdnj", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-moul1hyot8g0a7.webp"], ["home", "ต้นคริสต์มาสต้นสนหิมะ ไม่ร่วง", "5VX6Tfq1NV", "https://down-tx-th.img.susercontent.com/th-11134207-81zti-mifk6d6c4oaqda.webp"], ["home", "กระทะผัดไม่ติด Redchef 20 ซม.", "W8QWUdiTa", "https://down-tx-th.img.susercontent.com/cn-11134207-820l4-mvo7usbxutxj7e.webp"], ["home", "ชั้นวางของเหล็ก Elife 3–5 ชั้น", "1gKNueUg64", "https://down-tx-th.img.susercontent.com/th-11134207-7rasa-m5tragsh5hreac.webp"], ["home", "ที่คว่ำจานมีฝาปิด Double Lock", "AAIw2HEolj", "https://down-tx-th.img.susercontent.com/th-11134207-7rasd-maksnodc6v9b15.webp"], ["home", "ชุดไม้กวาด RANDY M9 พร้อมที่ตักขยะ", "2VtUuBzsUX", "https://down-tx-th.img.susercontent.com/th-11134207-23010-h6umddeefimv97.webp"], ["home", "ไม้เช็ดกระจกสเปรย์ BOOMJOY", "5LDgHP37FX", "https://down-tx-th.img.susercontent.com/cn-11134207-7ras8-m2w16wnqbvgtc5.webp"], ["home", "น้ำยาปรับผ้านุ่ม Withat 3 ลิตร", "4fxzUC40pH", "https://down-tx-th.img.susercontent.com/th-11134207-81ztq-mvo1jrrqqm13bb.webp"], ["home", "ราวตากผ้าสแตนเลส 2 ราว มีล้อ", "2gCv6WUBgW", "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-moj2nps9e7t867.webp"], ["home", "ผ้าห่มขนกระต่าย นุ่มฟู 4 ฟุต", "AAIw2JDs8v", "https://down-tx-th.img.susercontent.com/cn-11134207-7ras8-m264w9s118ce14.webp"], ["home", "ถุงขยะดำชนิดหนา 1 กก.", "2gCv6WzoK5", "https://down-tx-th.img.susercontent.com/th-11134207-81ztj-mu801httw64n45.webp"], ["beauty", "กันแดด SKINPRO Rx ผิวแพ้ง่าย SPF50+", "114h7ULhTv", "https://down-tx-th.img.susercontent.com/th-11134207-81ztf-mrq6mkzutfy942.webp"], ["beauty", "Fae and Mae ครีมออร์แกนิกสำหรับเด็ก", "7Kykf8Bc7p", "https://down-tx-th.img.susercontent.com/th-11134207-81ztg-mv32qh6rc551d9.webp"], ["beauty", "BOND Perfume Shower Gel 500 ml", "5q9wsNTldJ", "https://down-tx-th.img.susercontent.com/th-11134207-81ztn-mvrdlwpcy0oz2e.webp"], ["beauty", "น้ำหอม Hanky House กลิ่นโรงแรมหรู", "20xEJLsKxe", "https://down-tx-th.img.susercontent.com/sg-11134201-81ztt-mml788tee96p8a.webp"], ["beauty", "พาเลท CARSLAN 4in1 ตา แก้ม ไฮไลท์", "5LDgHTsIRm", "https://down-tx-th.img.susercontent.com/cn-11134207-820l4-mu7eioaf318o7d.webp"], ["beauty", "MEDIHEAL Collagen Eye Patch 60 แผ่น", "AUvmQyp3dQ", "https://down-tx-th.img.susercontent.com/sg-11134207-8259a-mvgyc2k9k9vte8.webp"], ["beauty", "Moleculogy Lip Mask 20g", "30plVD8Kz0", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mut0gjxeb3et37.webp"], ["beauty", "INGU Brightening Crystal Serum", "1qdo74eCyp", "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mu8lol4w01l4d5.webp"], ["beauty", "ยาสีฟัน Dentiste Nighttime 2 ฟรี 1", "8pnYRxGjMe", "https://down-tx-th.img.susercontent.com/th-11134207-81ztc-mvn3kw5uz281c9.webp"], ["beauty", "แชมพู Ultra Mild by Babi Mild 470 มล.", "8fU8G5pPzU", "https://down-tx-th.img.susercontent.com/th-11134207-81ztl-mrph9xe6qnlza8.webp"], ["beauty", "ลิปไชน์ L'Oréal Infallible 6 เฉดใหม่", "80ERSs4wuz", "https://down-tx-th.img.susercontent.com/sg-11134201-825b5-mvqaoo2i2pkwc4.webp"], ["mom", "สีเทียนเด็ก Jarmelo หมุนได้", "3B9BhagNv8", "https://down-tx-th.img.susercontent.com/th-11134207-81ztc-muk3lyiserr446.webp"], ["mom", "จักรยานเด็ก 16–22 นิ้ว มีเกียร์", "3Vm26DmPZM", "https://down-tx-th.img.susercontent.com/th-11134207-81ztk-mjs3ch2vjw1sa0.webp"], ["mom", "ตัวต่อบล็อก 1000 ชิ้น", "W8QWixqBV", "https://down-tx-th.img.susercontent.com/sg-11134201-8259j-mt0lc9x7cjd357.webp"], ["mom", "ตัวต่อนาโน 3 มิติ ลายการ์ตูน", "3Vm26Fcnvj", "https://down-tx-th.img.susercontent.com/th-11134207-7ra0g-mcq4vmnikvd1d3.webp"], ["mom", "นิทาน 2 ภาษา MISBOOK 15 เล่ม", "7KykfIood9", "https://down-tx-th.img.susercontent.com/th-11134207-81ztq-mv13y66fkutc01.webp"], ["mom", "ชุดนิทานหมอประเสริฐแนะนำ 6 เล่ม", "1C9vpZE2M", "https://down-tx-th.img.susercontent.com/th-11134207-7rasg-m5za7hj4u7bxf4.webp"], ["mom", "คุกกี้ข้าวผสมตับสำหรับเด็ก", "1gKNuubLRD", "https://down-tx-th.img.susercontent.com/th-11134207-81zte-mrzvg0uc4jk147.webp"], ["mom", "ทิชชู่เปียก ViVa 5 ห่อ", "8VAi3TNMSp", "https://down-tx-th.img.susercontent.com/th-11134207-7ra0q-mdbelhyl9f5s78.webp"], ["mom", "กระเป๋าคุณแม่ ตะกร้าผ้าฝ้าย", "7VIArdjroi", "https://down-tx-th.img.susercontent.com/th-11134207-81zti-mu8zsnl4rkebb4.webp"], ["mom", "กระเป๋าเป้เด็กอนุบาล KLYM", "1W0xid6zZJ", "https://down-tx-th.img.susercontent.com/th-11134207-81ztp-muks03a0zqbnb4.webp"], ["mom", "Eucerin pH5 Baby Wash & Shampoo", "1C9vsP0Yb", "https://down-tx-th.img.susercontent.com/th-11134207-81ztj-mkugn8i4hvybd3.webp"], ["mom", "จักรยานขาไถ Balance Bike 12 นิ้ว", "2La4iAk69A", "https://down-tx-th.img.susercontent.com/th-11134207-81zto-mlqf10uapmh0ac.webp"], ["mom", "กางเกงผ้าอ้อม MamyPoko ออร์แกนิค", "6q2U4wGVuF", "https://down-tx-th.img.susercontent.com/th-11134201-7rasa-mar9qaowk8xie5.webp"], ["gadget", "กล้องวงจรปิดโซลาร์ USEE D80 2 เลนส์", "9zzVqHQGmh", "https://down-tx-th.img.susercontent.com/sg-11134201-821d2-mh3130pcypzga8.webp"], ["gadget", "ขาตั้งมือถือ Ulanzi MT85 MagSafe", "5VX6U16pwE", "https://down-tx-th.img.susercontent.com/th-11134207-81ztq-mnzge8yg07wh05.webp"], ["gadget", "ไม้เซลฟี่ TNW L18 ยาว 1.8 ม.", "gRqj9GvXs", "https://down-tx-th.img.susercontent.com/th-11134207-7r98y-lom8twby62zo9f.webp"], ["gadget", "ลำโพงบลูทูธ GOOJODOQ Ab4086", "7fbb41LHbX", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mlepxw72jpxhea.webp"], ["gadget", "หม้อทอดไร้น้ำมัน HAN RIVER 8L", "4LL95tln5S", "https://down-tx-th.img.susercontent.com/th-11134207-81ztf-mo4wximain7n34.webp"], ["gadget", "กาต้มน้ำปรับอุณหภูมิ DODOLOVE", "5AuG5Rcv9G", "https://down-tx-th.img.susercontent.com/th-11134207-7qul3-lgvp81kmoagkb7.webp"], ["gadget", "กาต้มน้ำไฟฟ้า Seagull 1 ลิตร", "4VeZIDryED", "https://down-tx-th.img.susercontent.com/th-11134201-7ra0g-mdk3ozg4wdlfdf.webp"], ["gadget", "หัวชาร์จเร็ว AUKEY GaN 20–65W", "2VtUuYGycz", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mpnegulo29due3.webp"], ["gadget", "โคมไฟเพดาน LED SYIP", "W8QWtXBzc", "https://down-tx-th.img.susercontent.com/th-11134207-7rasl-m8a74cpcuj1q13.webp"], ["gadget", "คีย์บอร์ด GOOJODOQ ไฟ RGB เสียงเงียบ", "5LDgHmtHdi", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mqojp5b99hxn2e.webp"], ["gadget", "กล้องวงจรปิด IMOU Cruiser Dual", "3LSbuUVGyI", "https://down-tx-th.img.susercontent.com/th-11134207-81zte-micsehqw7zlw9f.webp"], ["food", "ซอสปรุงรสเด็ก Begin โซเดียมต่ำ", "9AQOqs7a45", "https://down-tx-th.img.susercontent.com/th-11134207-7qukz-lfz1gwprmhov3c.webp"], ["food", "ซอสหมีปรุง ผัดกะเพราพริกแห้ง", "7AfKTCXkuX", "https://down-tx-th.img.susercontent.com/sg-11134201-22100-5v6ufnhvonivfd.webp"], ["food", "สก๊อต กิ๊ฟท์บ๊อกซ์ ชุดของขวัญ", "4LL95zw14X", "https://down-tx-th.img.susercontent.com/sg-11134201-824im-mpw7j3z2u2vjeb.webp"], ["food", "พุทรานมสดแช่อิ่ม ชาววัง", "2gCv6xw7dI", "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mvr9dqcfqqkjd1.webp"], ["food", "สาหร่ายม้วนย่าง โคคิริ 20 ห่อ", "2gCv6yALur", "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mrpbyo1s3wn458.webp"], ["food", "Beng Beng เวเฟอร์ช็อกโกแลต 3 แพ็ค", "1qdo7RVfpi", "https://down-tx-th.img.susercontent.com/th-11134207-81zti-mu1mnukudnuy9d.webp"], ["food", "Matchazuki มัทฉะ", "8VAi3i1UUZ", "https://down-tx-th.img.susercontent.com/th-11134207-81zth-mv41o53gowsla9.webp"], ["food", "คุกกี้ Bourbon Hello Kitty Cocoa", "2La4iO0qTg", "https://down-tx-th.img.susercontent.com/th-11134207-81ztc-mu2zanvp22vbab.webp"], ["food", "BAAM ISO Absolute Zero 5 lb", "8pnYSLTiqB", "https://down-tx-th.img.susercontent.com/th-11134207-81ztl-mm5main20jcwe6.webp"], ["food", "อัลมอนด์อบ Blue Diamond 400 ก.", "4B1itm3yqh", "https://down-tx-th.img.susercontent.com/th-11134207-7r98w-lq1oxlhn9yqic7.webp"], ["food", "เมล็ดกาแฟคั่วเข้ม PK Dark Roast 1 กก.", "5VX6UES7Zi", "https://down-tx-th.img.susercontent.com/th-11134207-7rasa-m1tk98tjrpm1ec.webp"], ["food", "ขนมปังปี๊บ VFOODS", "9pg5eG2EyO", "https://down-tx-th.img.susercontent.com/th-11134207-7rasc-m1rxdd6qgi211e.webp"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const head=document.getElementById('head'),list=document.getElementById('list'),bar=document.getElementById('bar'),q=document.getElementById('q');
+let cur=null;
+function render(){
+  const fn=(location.pathname.split('/').pop()||'').replace('.html',''),key=location.hash.slice(1)||fn,pg=PAGES.find(p=>p.key===key);
+  cur=pg||null;
+  const root=document.documentElement.style;
+  if(!pg){
+    root.setProperty('--c','#ee4d2d');
+    document.title='ลิงก์รวมสินค้า';
+    head.innerHTML='<div class="logo">🛒</div><h1>ลิงก์รวมสินค้า</h1><p>เลือกเพจที่คุณตามมา แล้วแตะสินค้าเพื่อไปซื้อที่ Shopee</p>';
+    bar.hidden=true;
+    list.innerHTML='<div class="pages">'+PAGES.map(p=>`<a class="pg" href="${p.key}.html"><i style="background:${p.c};color:#fff">${p.e}</i><div><b>${esc(p.name)}</b><span>${esc(p.ig)} · ${P.filter(x=>x[0]===p.key).length} สินค้า</span></div></a>`).join('')+'</div>';
+    return;
+  }
+  root.setProperty('--c',pg.c);
+  document.title=pg.name+' · ลิงก์ซื้อของ';
+  head.innerHTML=`<a class="back" href="./">← ทุกเพจ</a><div class="logo">${pg.e}</div><h1>${esc(pg.name)}</h1><p><span class="handle">${esc(pg.ig)}</span> · ${esc(pg.tag)}</p>`;
+  bar.hidden=false;q.value='';draw();
+}
+function draw(){
+  if(!cur)return;
+  const t=q.value.trim().toLowerCase();
+  const items=P.map((x,i)=>[x,i]).filter(([x])=>x[0]===cur.key&&(!t||x[1].toLowerCase().includes(t)));
+  list.innerHTML=items.length?'<div class="grid">'+items.map(([x,i])=>`<a class="p" href="https://s.shopee.co.th/${esc(x[2])}" target="_blank" rel="noopener sponsored"><img src="p${i}.jpg" alt="" loading="lazy" width="360" height="360"><span class="t">${esc(x[1])}</span><span class="b">ซื้อที่ Shopee</span></a>`).join('')+'</div>':'<p class="empty">ไม่เจอสินค้านี้ ลองพิมพ์คำอื่น หรือดูลิงก์ในโพสต์บนเฟซบุ๊กของเพจ</p>';
+}
+q.addEventListener('input',draw);
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+render();
+}
+</script>
+</body>
+</html>
